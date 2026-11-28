@@ -27,7 +27,8 @@
       "streak_3": "2026-11-03T21:46:51.946578+00:00",
       "redeem_checkin_1": "2026-11-03T21:47:10.042241+00:00",
       "redeem_checkin_2": "2026-11-07T22:41:14.654268+00:00",
-      "redeem_total_5": "2026-11-07T22:41:14.686416+00:00"
+      "redeem_total_5": "2026-11-07T22:41:14.686416+00:00",
+      "attend_5": "2026-11-28T21:59:07.112549+00:00"
     },
     "founded": {}
   },
@@ -48,12 +49,14 @@
       "prefix_79",
       "suffix_57",
       "prefix_89",
-      "suffix_67"
+      "suffix_67",
+      "prefix_80",
+      "suffix_58"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 292,
+    "messages": 293,
     "active_months": 1,
     "first_seen": "2026-11"
   },
