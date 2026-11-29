@@ -5,18 +5,22 @@
   "legacy": 0,
   "achievements": {
     "earned": {
-      "chat_10": "2026-11-15T23:00:17.381085+00:00"
+      "chat_10": "2026-11-15T23:00:17.381085+00:00",
+      "attend_3": "2026-11-29T22:45:20.886574+00:00",
+      "chat_stick": "2026-11-29T22:45:20.908142+00:00"
     },
     "founded": {}
   },
   "decorations": {
     "unlocked": [
-      "prefix_7"
+      "prefix_7",
+      "prefix_79",
+      "suffix_57"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 23,
+    "messages": 24,
     "active_months": 1,
     "first_seen": "2026-08-18T21:37:53.257162+00:00"
   },
