@@ -6,18 +6,21 @@
   "achievements": {
     "earned": {
       "redeem_pet_1": "2026-11-30T21:52:14.102768+00:00",
-      "chat_10": "2026-11-30T21:54:01.474877+00:00"
+      "chat_10": "2026-11-30T21:54:01.474877+00:00",
+      "chat_tail": "2026-11-30T21:59:18.363358+00:00",
+      "chat_floofy": "2026-11-30T21:59:18.380934+00:00"
     },
     "founded": {}
   },
   "decorations": {
     "unlocked": [
-      "prefix_7"
+      "prefix_7",
+      "prefix_139"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 15,
+    "messages": 27,
     "active_months": 1,
     "first_seen": "2026-11-30T21:52:05.918564+00:00"
   },
