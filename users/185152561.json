@@ -1,0 +1,28 @@
+{
+  "user_id": "185152561",
+  "username": "sakuhizashi",
+  "pfp_url": "",
+  "legacy": 0,
+  "achievements": {
+    "earned": {
+      "chat_stinky": "2026-12-01T16:22:34.020513+00:00"
+    },
+    "founded": {}
+  },
+  "decorations": {
+    "unlocked": [],
+    "active": {}
+  },
+  "stats": {
+    "messages": 3,
+    "active_months": 1,
+    "first_seen": "2026-12-01T16:22:33.984432+00:00"
+  },
+  "top_months": [
+    {
+      "month": "2026-12",
+      "kind": "chat",
+      "rank": 1
+    }
+  ]
+}
