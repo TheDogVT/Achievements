@@ -6,7 +6,8 @@
   "achievements": {
     "earned": {
       "redeem_checkin_1": "2026-11-29T21:47:17.313484+00:00",
-      "chat_10": "2026-11-29T21:49:18.162485+00:00"
+      "chat_10": "2026-11-29T21:49:18.162485+00:00",
+      "redeem_checkin_2": "2026-12-03T21:22:38.550231+00:00"
     },
     "founded": {}
   },
@@ -17,8 +18,8 @@
     "active": {}
   },
   "stats": {
-    "messages": 13,
-    "active_months": 1,
+    "messages": 19,
+    "active_months": 2,
     "first_seen": "2026-11-29T21:43:13.732542+00:00"
   },
   "top_months": []
