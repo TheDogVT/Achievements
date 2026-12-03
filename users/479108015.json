@@ -110,11 +110,5 @@
     "active_months": 2,
     "first_seen": "2026-11"
   },
-  "top_months": [
-    {
-      "month": "2026-12",
-      "kind": "chat",
-      "rank": 2
-    }
-  ]
+  "top_months": []
 }
