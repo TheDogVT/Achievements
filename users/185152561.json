@@ -18,11 +18,5 @@
     "active_months": 1,
     "first_seen": "2026-12-01T16:22:33.984432+00:00"
   },
-  "top_months": [
-    {
-      "month": "2026-12",
-      "kind": "chat",
-      "rank": 3
-    }
-  ]
+  "top_months": []
 }
