@@ -6,7 +6,8 @@
   "achievements": {
     "earned": {
       "redeem_checkin_1": "2026-12-04T21:25:13.424752+00:00",
-      "gamble_total_win_1": "2026-12-04T21:26:41.822868+00:00"
+      "gamble_total_win_1": "2026-12-04T21:26:41.822868+00:00",
+      "redeem_pet_1": "2026-12-04T21:37:26.594803+00:00"
     },
     "founded": {}
   },
@@ -15,7 +16,7 @@
     "active": {}
   },
   "stats": {
-    "messages": 1,
+    "messages": 2,
     "active_months": 1,
     "first_seen": "2026-12"
   },
