@@ -1,7 +1,7 @@
 {
   "user_id": "1554497154",
   "username": "me_jace",
-  "pfp_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f3256799-9835-4cbc-ac81-4d89d3fdb06f-profile_image-300x300.jpeg",
+  "pfp_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242a23b5-ff2d-4504-8c24-17550f85b69f-profile_image-300x300.jpeg",
   "legacy": 0,
   "achievements": {
     "earned": {
@@ -21,7 +21,8 @@
       "streak_5": "2026-11-30T21:25:39.808408+00:00",
       "redeem_checkin_10": "2026-11-30T21:25:39.832136+00:00",
       "chat_100": "2026-11-30T21:27:28.896651+00:00",
-      "redeem_total_25": "2026-12-04T21:33:10.959083+00:00"
+      "redeem_total_25": "2026-12-04T21:33:10.959083+00:00",
+      "redeem_pet_5": "2026-12-06T22:55:48.809629+00:00"
     },
     "founded": {}
   },
@@ -44,7 +45,7 @@
     "active": {}
   },
   "stats": {
-    "messages": 115,
+    "messages": 120,
     "active_months": 2,
     "first_seen": "2026-11-07T21:26:05.481534+00:00"
   },
