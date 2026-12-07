@@ -204,19 +204,19 @@
     }
   },
   "stats": {
-    "messages": 1331,
+    "messages": 1332,
     "active_months": 2,
     "first_seen": "2026-11"
   },
   "top_months": [
     {
       "month": "2026-12",
-      "kind": "gifted",
-      "rank": 1
+      "kind": "cheers",
+      "rank": 2
     },
     {
       "month": "2026-12",
-      "kind": "cheers",
+      "kind": "gifted",
       "rank": 2
     }
   ]
