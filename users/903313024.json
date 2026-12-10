@@ -23,7 +23,8 @@
       "chat_tail": "2026-12-06T22:17:11.172491+00:00",
       "attend_10": "2026-12-07T22:22:18.787801+00:00",
       "redeem_checkin_10": "2026-12-07T22:22:18.810515+00:00",
-      "gamble_win_total_10k": "2026-12-07T22:23:02.660831+00:00"
+      "gamble_win_total_10k": "2026-12-07T22:23:02.660831+00:00",
+      "streak_5": "2026-12-10T21:54:58.720360+00:00"
     },
     "founded": {}
   },
@@ -41,14 +42,16 @@
       "prefix_80",
       "suffix_58",
       "prefix_81",
-      "suffix_59"
+      "suffix_59",
+      "prefix_90",
+      "suffix_68"
     ],
     "active": {
       "name_prefix": "prefix_16"
     }
   },
   "stats": {
-    "messages": 443,
+    "messages": 445,
     "active_months": 2,
     "first_seen": "2026-11"
   },
