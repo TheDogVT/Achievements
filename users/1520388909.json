@@ -6,19 +6,22 @@
   "achievements": {
     "earned": {
       "chat_chaos": "2026-12-10T21:11:16.891316+00:00",
-      "cheer_time_1": "2026-12-10T21:15:15.618981+00:00"
+      "cheer_time_1": "2026-12-10T21:15:15.618981+00:00",
+      "redeem_checkin_1": "2026-12-10T21:23:10.882548+00:00",
+      "chat_10": "2026-12-10T21:23:27.341852+00:00"
     },
     "founded": {}
   },
   "decorations": {
     "unlocked": [
       "prefix_16",
-      "prefix_8"
+      "prefix_8",
+      "prefix_7"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 5,
+    "messages": 10,
     "active_months": 1,
     "first_seen": "2026-12-10T21:08:52.717163+00:00"
   },
