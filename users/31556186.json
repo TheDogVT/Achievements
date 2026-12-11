@@ -5,7 +5,8 @@
   "legacy": 1,
   "achievements": {
     "earned": {
-      "chat_chain_member": "2026-11-02T03:59:37.380559+00:00"
+      "chat_chain_member": "2026-11-02T03:59:37.380559+00:00",
+      "chat_10": "2026-12-11T21:25:38.514495+00:00"
     },
     "founded": {}
   },
@@ -13,13 +14,14 @@
     "unlocked": [
       "prefix_141",
       "name_28",
-      "suffix_108"
+      "suffix_108",
+      "prefix_7"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 9,
-    "active_months": 1,
+    "messages": 11,
+    "active_months": 2,
     "first_seen": "2026-11"
   },
   "top_months": []
