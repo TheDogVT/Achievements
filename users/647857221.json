@@ -9,7 +9,8 @@
       "chat_bath": "2026-11-23T22:24:57.573903+00:00",
       "chat_10": "2026-11-23T22:25:40.055013+00:00",
       "gamble_total_win_1": "2026-11-23T22:27:01.675045+00:00",
-      "redeem_checkin_1": "2026-11-23T22:32:36.348040+00:00"
+      "redeem_checkin_1": "2026-11-23T22:32:36.348040+00:00",
+      "redeem_checkin_2": "2026-12-11T21:09:26.833572+00:00"
     },
     "founded": {}
   },
@@ -23,8 +24,8 @@
     "active": {}
   },
   "stats": {
-    "messages": 29,
-    "active_months": 1,
+    "messages": 30,
+    "active_months": 2,
     "first_seen": "2026-11"
   },
   "top_months": []

@@ -134,11 +134,12 @@
       "name_base": "name_28",
       "name_suffix": "suffix_79",
       "washi_color": "washi_pink",
-      "washi_position": "washi_corner_tl"
+      "washi_position": "washi_corner_tl",
+      "system_badge": "system_first"
     }
   },
   "stats": {
-    "messages": 753,
+    "messages": 756,
     "active_months": 2,
     "first_seen": "2026-11"
   },
