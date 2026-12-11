@@ -5,16 +5,19 @@
   "legacy": 0,
   "achievements": {
     "earned": {
-      "chat_sniff": "2026-12-06T21:40:47.239114+00:00"
+      "chat_sniff": "2026-12-06T21:40:47.239114+00:00",
+      "chat_10": "2026-12-11T21:35:19.034868+00:00"
     },
     "founded": {}
   },
   "decorations": {
-    "unlocked": [],
+    "unlocked": [
+      "prefix_7"
+    ],
     "active": {}
   },
   "stats": {
-    "messages": 9,
+    "messages": 10,
     "active_months": 1,
     "first_seen": "2026-12-06T21:39:35.735524+00:00"
   },
