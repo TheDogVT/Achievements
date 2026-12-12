@@ -6,18 +6,20 @@
   "achievements": {
     "earned": {
       "chat_sniff": "2026-12-06T21:40:47.239114+00:00",
-      "chat_10": "2026-12-11T21:35:19.034868+00:00"
+      "chat_10": "2026-12-11T21:35:19.034868+00:00",
+      "chat_100": "2026-12-12T00:16:41.492047+00:00"
     },
     "founded": {}
   },
   "decorations": {
     "unlocked": [
-      "prefix_7"
+      "prefix_7",
+      "prefix_2"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 99,
+    "messages": 102,
     "active_months": 1,
     "first_seen": "2026-12-06T21:39:35.735524+00:00"
   },
