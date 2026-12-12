@@ -130,7 +130,7 @@
     }
   },
   "stats": {
-    "messages": 1494,
+    "messages": 1498,
     "active_months": 2,
     "first_seen": "2026-11"
   },
@@ -139,6 +139,11 @@
       "month": "2026-11",
       "kind": "donations",
       "rank": 1
+    },
+    {
+      "month": "2026-12",
+      "kind": "chat",
+      "rank": 3
     }
   ]
 }
