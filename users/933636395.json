@@ -6,18 +6,21 @@
   "achievements": {
     "earned": {
       "chat_10": "2026-12-12T22:02:01.136234+00:00",
-      "chat_treats": "2026-12-12T22:04:10.819762+00:00"
+      "chat_treats": "2026-12-12T22:04:10.819762+00:00",
+      "chat_goodboy": "2026-12-12T22:56:09.954831+00:00"
     },
     "founded": {}
   },
   "decorations": {
     "unlocked": [
-      "prefix_7"
+      "prefix_7",
+      "prefix_18",
+      "suffix_8"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 19,
+    "messages": 26,
     "active_months": 1,
     "first_seen": "2026-12-12T21:47:23.216037+00:00"
   },
