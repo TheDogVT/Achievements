@@ -1,11 +1,13 @@
 {
   "user_id": "849716305",
   "username": "v1p3r_0909",
-  "pfp_url": "",
+  "pfp_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8a792cad-a070-446f-9117-236c366fcc13-profile_image-300x300.png",
   "legacy": 0,
   "achievements": {
     "earned": {
-      "chat_10": "2026-12-12T22:21:22.627454+00:00"
+      "chat_10": "2026-12-12T22:21:22.627454+00:00",
+      "redeem_checkin_1": "2026-12-12T22:22:40.293720+00:00",
+      "redeem_pet_1": "2026-12-12T22:22:52.593036+00:00"
     },
     "founded": {}
   },
@@ -16,7 +18,7 @@
     "active": {}
   },
   "stats": {
-    "messages": 12,
+    "messages": 16,
     "active_months": 1,
     "first_seen": "2026-12-12T22:19:22.174913+00:00"
   },
