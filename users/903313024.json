@@ -25,7 +25,8 @@
       "redeem_checkin_10": "2026-12-07T22:22:18.810515+00:00",
       "gamble_win_total_10k": "2026-12-07T22:23:02.660831+00:00",
       "streak_5": "2026-12-10T21:54:58.720360+00:00",
-      "streak_7": "2026-12-12T22:42:15.258688+00:00"
+      "streak_7": "2026-12-12T22:42:15.258688+00:00",
+      "chat_500": "2026-12-12T22:46:30.373831+00:00"
     },
     "founded": {}
   },
@@ -47,14 +48,15 @@
       "prefix_90",
       "suffix_68",
       "prefix_91",
-      "suffix_69"
+      "suffix_69",
+      "prefix_3"
     ],
     "active": {
-      "name_prefix": "prefix_16"
+      "name_prefix": "prefix_91"
     }
   },
   "stats": {
-    "messages": 490,
+    "messages": 501,
     "active_months": 2,
     "first_seen": "2026-11"
   },
