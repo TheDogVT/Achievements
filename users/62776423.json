@@ -81,7 +81,9 @@
       "redeem_pet_10": "2026-12-06T21:18:19.703110+00:00",
       "chat_1k": "2026-12-06T21:47:57.334454+00:00",
       "streak_10": "2026-12-07T21:30:24.011241+00:00",
-      "chat_yap": "2026-12-12T00:15:18.141351+00:00"
+      "chat_yap": "2026-12-12T00:15:18.141351+00:00",
+      "attend_25": "2026-12-12T21:10:15.715836+00:00",
+      "redeem_first_1": "2026-12-12T21:10:15.827452+00:00"
     },
     "founded": {
       "chat_vacuum": "2026-11-01T21:21:34.403127+00:00",
@@ -141,14 +143,19 @@
       "name_5",
       "prefix_4",
       "prefix_92",
-      "suffix_70"
+      "suffix_70",
+      "prefix_82",
+      "suffix_60",
+      "prefix_101",
+      "suffix_79"
     ],
     "active": {
-      "name_prefix": "prefix_130"
+      "name_prefix": "prefix_130",
+      "system_badge": "system_first"
     }
   },
   "stats": {
-    "messages": 1208,
+    "messages": 1210,
     "active_months": 2,
     "first_seen": "2026-11"
   },
