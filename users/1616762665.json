@@ -9,18 +9,24 @@
       "redeem_checkin_1": "2026-12-10T23:32:45.294957+00:00",
       "chat_10": "2026-12-11T22:58:35.552884+00:00",
       "redeem_checkin_2": "2026-12-11T22:58:53.159111+00:00",
-      "redeem_total_5": "2026-12-11T22:58:53.172111+00:00"
+      "redeem_total_5": "2026-12-11T22:58:53.172111+00:00",
+      "attend_3": "2026-12-12T22:09:27.458161+00:00",
+      "streak_3": "2026-12-12T22:09:27.479920+00:00"
     },
     "founded": {}
   },
   "decorations": {
     "unlocked": [
-      "prefix_7"
+      "prefix_7",
+      "prefix_79",
+      "suffix_57",
+      "prefix_89",
+      "suffix_67"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 12,
+    "messages": 14,
     "active_months": 1,
     "first_seen": "2026-12-10T23:30:49.354997+00:00"
   },
