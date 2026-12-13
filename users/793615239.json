@@ -6,14 +6,17 @@
   "achievements": {
     "earned": {
       "redeem_pet_1": "2026-11-16T23:07:01.681733+00:00",
-      "attend_3": "2026-11-26T22:43:44.486130+00:00"
+      "attend_3": "2026-11-26T22:43:44.486130+00:00",
+      "attend_5": "2026-12-13T23:50:48.687669+00:00"
     },
     "founded": {}
   },
   "decorations": {
     "unlocked": [
       "prefix_79",
-      "suffix_57"
+      "suffix_57",
+      "prefix_80",
+      "suffix_58"
     ],
     "active": {}
   },
