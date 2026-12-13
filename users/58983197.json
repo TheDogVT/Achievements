@@ -126,11 +126,12 @@
       "name_base": "name_28",
       "name_suffix": "suffix_107",
       "washi_color": "washi_mint",
-      "washi_position": "washi_top_left"
+      "washi_position": "washi_top_left",
+      "system_badge": "system_first"
     }
   },
   "stats": {
-    "messages": 1552,
+    "messages": 1556,
     "active_months": 2,
     "first_seen": "2026-11"
   },
