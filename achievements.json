@@ -1017,6 +1017,12 @@
       "desc": "Awarded for using 200 channel point redeems.",
       "amount": 200,
       "type": "total"
+    },
+    "redeem_total_300": {
+      "name": "Can't stop playing with Dog",
+      "desc": "Awarded for using 300 channel point redeems.",
+      "amount": 300,
+      "type": "total"
     }
   }
 }
