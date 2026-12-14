@@ -5,7 +5,8 @@
   "legacy": 0,
   "achievements": {
     "earned": {
-      "chat_10": "2026-12-13T21:57:37.586205+00:00"
+      "chat_10": "2026-12-13T21:57:37.586205+00:00",
+      "redeem_checkin_1": "2026-12-14T23:40:22.240793+00:00"
     },
     "founded": {}
   },
@@ -16,7 +17,7 @@
     "active": {}
   },
   "stats": {
-    "messages": 11,
+    "messages": 13,
     "active_months": 1,
     "first_seen": "2026-12-13T21:50:35.104206+00:00"
   },
