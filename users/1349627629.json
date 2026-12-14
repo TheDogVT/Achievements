@@ -5,7 +5,8 @@
   "legacy": 1,
   "achievements": {
     "earned": {
-      "attend_3": "2026-11-05T23:42:42.032654+00:00"
+      "attend_3": "2026-11-05T23:42:42.032654+00:00",
+      "redeem_checkin_1": "2026-12-14T21:23:55.584402+00:00"
     },
     "founded": {}
   },
@@ -17,8 +18,8 @@
     "active": {}
   },
   "stats": {
-    "messages": 1,
-    "active_months": 1,
+    "messages": 4,
+    "active_months": 2,
     "first_seen": "2026-11"
   },
   "top_months": []
