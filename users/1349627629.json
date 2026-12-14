@@ -6,19 +6,21 @@
   "achievements": {
     "earned": {
       "attend_3": "2026-11-05T23:42:42.032654+00:00",
-      "redeem_checkin_1": "2026-12-14T21:23:55.584402+00:00"
+      "redeem_checkin_1": "2026-12-14T21:23:55.584402+00:00",
+      "chat_10": "2026-12-14T21:34:57.268970+00:00"
     },
     "founded": {}
   },
   "decorations": {
     "unlocked": [
       "prefix_79",
-      "suffix_57"
+      "suffix_57",
+      "prefix_7"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 9,
+    "messages": 10,
     "active_months": 2,
     "first_seen": "2026-11"
   },
