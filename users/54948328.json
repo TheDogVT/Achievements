@@ -103,7 +103,8 @@
       "attend_25": "2026-12-07T21:01:12.600507+00:00",
       "cheer_cumulative_5k": "2026-12-10T21:23:46.577907+00:00",
       "cheer_666": "2026-12-10T21:23:46.596240+00:00",
-      "gifted_times_5": "2026-12-11T22:17:55.389650+00:00"
+      "gifted_times_5": "2026-12-11T22:17:55.389650+00:00",
+      "streak_30": "2026-12-14T21:02:24.175875+00:00"
     },
     "founded": {
       "cheer_message_100": "2026-11-01T21:21:19.800434+00:00",
@@ -255,18 +256,21 @@
       "suffix_60",
       "name_6",
       "prefix_43",
-      "suffix_31"
+      "suffix_31",
+      "prefix_95",
+      "suffix_73"
     ],
     "active": {
       "name_prefix": "prefix_78",
       "name_base": "name_5",
       "name_suffix": "suffix_107",
       "washi_color": "washi_lavender",
-      "washi_position": "washi_top_center"
+      "washi_position": "washi_top_center",
+      "system_badge": "system_first"
     }
   },
   "stats": {
-    "messages": 2748,
+    "messages": 2749,
     "active_months": 2,
     "first_seen": "2026-11"
   },

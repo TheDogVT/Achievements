@@ -59,6 +59,12 @@
       "desc": "Three weeks. You are part of the furniture now.",
       "amount": 21,
       "type": "streak"
+    },
+    "streak_30": {
+      "name": "30 Day Streak!",
+      "desc": "A whole month. The streak is becoming a lifestyle.",
+      "amount": 30,
+      "type": "streak"
     }
   },
   "chat": {

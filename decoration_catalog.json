@@ -1604,6 +1604,39 @@
       }
     }
   },
+  "prefix_95": {
+    "slot": "name_prefix",
+    "display_name": "Monthly",
+    "achievement_name": "30 Day Streak!",
+    "achievement_category": "attendance",
+    "achievement_id": "streak_30",
+    "config": {
+      "font_family": "Varela Round",
+      "gradient_animation": "sheen",
+      "outline": "basic",
+      "text": "Monthly",
+      "text_gradient": [
+        {
+          "color": "#ef4444",
+          "pos": null
+        },
+        {
+          "color": "#ff7a18",
+          "pos": null
+        },
+        {
+          "color": "#ffd166",
+          "pos": null
+        }
+      ],
+      "text_gradient_direction": "45deg",
+      "unlock": {
+        "category": "attendance",
+        "id": "streak_30",
+        "type": "achievement"
+      }
+    }
+  },
   "prefix_140": {
     "slot": "name_prefix",
     "display_name": "Provoker",
@@ -3508,6 +3541,39 @@
       "unlock": {
         "category": "attendance",
         "id": "streak_21",
+        "type": "achievement"
+      }
+    }
+  },
+  "suffix_73": {
+    "slot": "name_suffix",
+    "display_name": "[ELITE]",
+    "achievement_name": "30 Day Streak!",
+    "achievement_category": "attendance",
+    "achievement_id": "streak_30",
+    "config": {
+      "font_family": "VT323",
+      "gradient_animation": "sheen",
+      "outline": "basic",
+      "text": "[ELITE]",
+      "text_gradient": [
+        {
+          "color": "#ef4444",
+          "pos": null
+        },
+        {
+          "color": "#ff7a18",
+          "pos": null
+        },
+        {
+          "color": "#ffd166",
+          "pos": null
+        }
+      ],
+      "text_gradient_direction": "45deg",
+      "unlock": {
+        "category": "attendance",
+        "id": "streak_30",
         "type": "achievement"
       }
     }
