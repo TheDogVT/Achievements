@@ -13,7 +13,10 @@
       "gamble_total_loss_1": "2026-11-01T21:52:13.119703+00:00",
       "chat_mailman": "2026-11-01T22:07:34.431462+00:00",
       "chat_bone": "2026-11-01T22:11:47.250368+00:00",
-      "redeem_checkin_1": "2026-11-05T21:48:34.398992+00:00"
+      "redeem_checkin_1": "2026-11-05T21:48:34.398992+00:00",
+      "attend_3": "2026-12-14T21:05:10.099589+00:00",
+      "redeem_checkin_2": "2026-12-14T21:05:10.140811+00:00",
+      "chat_sleepy": "2026-12-14T21:05:33.926239+00:00"
     },
     "founded": {}
   },
@@ -26,13 +29,16 @@
       "suffix_108",
       "prefix_140",
       "name_27",
-      "suffix_107"
+      "suffix_107",
+      "prefix_79",
+      "suffix_57",
+      "prefix_10"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 53,
-    "active_months": 1,
+    "messages": 55,
+    "active_months": 2,
     "first_seen": "2026-11"
   },
   "top_months": []
