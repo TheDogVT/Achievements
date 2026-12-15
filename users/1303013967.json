@@ -6,7 +6,8 @@
   "achievements": {
     "earned": {
       "chat_bork": "2026-11-20T21:16:18.946517+00:00",
-      "chat_cone": "2026-11-20T21:18:12.068418+00:00"
+      "chat_cone": "2026-11-20T21:18:12.068418+00:00",
+      "attend_3": "2026-12-15T00:36:15.479273+00:00"
     },
     "founded": {}
   },
@@ -14,13 +15,15 @@
     "unlocked": [
       "prefix_126",
       "suffix_100",
-      "suffix_103"
+      "suffix_103",
+      "prefix_79",
+      "suffix_57"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 4,
-    "active_months": 1,
+    "messages": 6,
+    "active_months": 2,
     "first_seen": "2026-11"
   },
   "top_months": []
