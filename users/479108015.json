@@ -115,7 +115,7 @@
     "active": {}
   },
   "stats": {
-    "messages": 670,
+    "messages": 678,
     "active_months": 2,
     "first_seen": "2026-11"
   },
@@ -123,7 +123,7 @@
     {
       "month": "2026-12",
       "kind": "gifted",
-      "rank": 1
+      "rank": 2
     }
   ]
 }
