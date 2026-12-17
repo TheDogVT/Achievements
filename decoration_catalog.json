@@ -845,6 +845,26 @@
       }
     }
   },
+  "prefix_5": {
+    "slot": "name_prefix",
+    "display_name": "Yapper",
+    "achievement_name": "Little Big Yapper.",
+    "achievement_category": "chat",
+    "achievement_id": "chat_5k",
+    "config": {
+      "animation": "none",
+      "font_family": "Varela Round",
+      "font_size": "10px",
+      "offset_x": "7px",
+      "outline": "none",
+      "text": "Yapper",
+      "unlock": {
+        "category": "chat",
+        "id": "chat_5k",
+        "type": "achievement"
+      }
+    }
+  },
   "prefix_51": {
     "slot": "name_prefix",
     "display_name": "Coded",

@@ -447,6 +447,12 @@
       "amount": 1000,
       "type": "cumulative"
     },
+    "chat_5k": {
+      "name": "Little Big Yapper.",
+      "desc": "Awarded for yapping 5,000 times.",
+      "amount": 5000,
+      "type": "cumulative"
+    },
     "chat_chain_starter": {
       "name": "Provoker",
       "desc": "Started an emote chain that reached ×5.",
