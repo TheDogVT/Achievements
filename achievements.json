@@ -942,6 +942,11 @@
       "desc": "Awarded for your 10th check-in.",
       "amount": 10
     },
+    "redeem_checkin_30": {
+      "name": "A Month Of Dedication!",
+      "desc": "Awarded for your 31st check-in.",
+      "amount": 31
+    },
     "redeem_pet_1": {
       "name": "He's a good boy, yes he is!",
       "desc": "Awarded for petting the dog.",
