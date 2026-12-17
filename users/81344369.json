@@ -131,16 +131,16 @@
       "suffix_60"
     ],
     "active": {
-      "name_prefix": "prefix_2",
+      "system_badge": "system_first",
+      "name_prefix": "prefix_10",
       "name_base": "name_28",
       "name_suffix": "suffix_79",
       "washi_color": "washi_pink",
-      "washi_position": "washi_corner_tl",
-      "system_badge": "system_first"
+      "washi_position": "washi_corner_tl"
     }
   },
   "stats": {
-    "messages": 887,
+    "messages": 891,
     "active_months": 2,
     "first_seen": "2026-11"
   },
