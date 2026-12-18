@@ -1,20 +1,23 @@
 {
   "user_id": "1048411998",
   "username": "vanjamarinevt",
-  "pfp_url": "",
+  "pfp_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/012a5619-8760-439b-b721-9b2892bfaf9c-profile_image-300x300.png",
   "legacy": 0,
   "achievements": {
     "earned": {
-      "chat_tail": "2026-12-18T21:33:49.821390+00:00"
+      "chat_tail": "2026-12-18T21:33:49.821390+00:00",
+      "chat_10": "2026-12-18T21:39:06.886895+00:00"
     },
     "founded": {}
   },
   "decorations": {
-    "unlocked": [],
+    "unlocked": [
+      "prefix_7"
+    ],
     "active": {}
   },
   "stats": {
-    "messages": 3,
+    "messages": 10,
     "active_months": 1,
     "first_seen": "2026-12-18T21:33:07.890320+00:00"
   },
