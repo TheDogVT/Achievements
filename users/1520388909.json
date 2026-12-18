@@ -19,7 +19,9 @@
       "streak_5": "2026-12-14T21:31:53.314018+00:00",
       "redeem_checkin_5": "2026-12-14T21:31:53.351718+00:00",
       "redeem_total_10": "2026-12-14T21:31:53.381122+00:00",
-      "chat_cone": "2026-12-17T21:18:01.351408+00:00"
+      "chat_cone": "2026-12-17T21:18:01.351408+00:00",
+      "streak_7": "2026-12-18T21:08:39.594932+00:00",
+      "redeem_first_1": "2026-12-18T21:08:41.736843+00:00"
     },
     "founded": {}
   },
@@ -36,12 +38,18 @@
       "suffix_58",
       "prefix_90",
       "suffix_68",
-      "suffix_103"
+      "suffix_103",
+      "prefix_91",
+      "suffix_69",
+      "prefix_101",
+      "suffix_79"
     ],
-    "active": {}
+    "active": {
+      "system_badge": "system_first"
+    }
   },
   "stats": {
-    "messages": 66,
+    "messages": 67,
     "active_months": 1,
     "first_seen": "2026-12-10T21:08:52.717163+00:00"
   },
