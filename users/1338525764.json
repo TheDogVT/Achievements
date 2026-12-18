@@ -5,7 +5,8 @@
   "legacy": 0,
   "achievements": {
     "earned": {
-      "attend_3": "2026-12-18T21:26:34.869213+00:00"
+      "attend_3": "2026-12-18T21:26:34.869213+00:00",
+      "redeem_pet_1": "2026-12-18T21:28:01.345403+00:00"
     },
     "founded": {}
   },
@@ -17,7 +18,7 @@
     "active": {}
   },
   "stats": {
-    "messages": 6,
+    "messages": 8,
     "active_months": 1,
     "first_seen": "2026-12-10T23:34:12.944535+00:00"
   },
