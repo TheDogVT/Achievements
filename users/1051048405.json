@@ -5,12 +5,16 @@
   "legacy": 0,
   "achievements": {
     "earned": {
-      "chat_tail": "2026-11-01T22:03:25.871094+00:00"
+      "chat_tail": "2026-11-01T22:03:25.871094+00:00",
+      "attend_3": "2026-12-18T23:20:15.320626+00:00"
     },
     "founded": {}
   },
   "decorations": {
-    "unlocked": [],
+    "unlocked": [
+      "prefix_79",
+      "suffix_57"
+    ],
     "active": {}
   },
   "stats": {
