@@ -79,7 +79,7 @@
     "active": {}
   },
   "stats": {
-    "messages": 2094,
+    "messages": 2406,
     "active_months": 2,
     "first_seen": "2026-11"
   },
@@ -87,7 +87,7 @@
     {
       "month": "2026-12",
       "kind": "chat",
-      "rank": 3
+      "rank": 1
     }
   ]
 }
