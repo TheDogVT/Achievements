@@ -1,6 +1,6 @@
 {
   "user_id": "1515971045",
-  "username": "yuuki_tanaka_",
+  "username": "decadent_doctor",
   "pfp_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c6f50841-4a58-4030-b367-3717eeddfc1a-profile_image-300x300.jpeg",
   "legacy": 0,
   "achievements": {
@@ -12,7 +12,8 @@
       "chat_yap": "2026-11-20T23:37:09.910842+00:00",
       "redeem_total_5": "2026-11-20T23:40:13.347325+00:00",
       "attend_3": "2026-11-27T21:45:58.512374+00:00",
-      "redeem_total_10": "2026-11-27T21:46:42.179971+00:00"
+      "redeem_total_10": "2026-11-27T21:46:42.179971+00:00",
+      "chat_100": "2026-12-21T22:56:24.367535+00:00"
     },
     "founded": {}
   },
@@ -20,13 +21,14 @@
     "unlocked": [
       "prefix_7",
       "prefix_79",
-      "suffix_57"
+      "suffix_57",
+      "prefix_2"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 99,
-    "active_months": 1,
+    "messages": 106,
+    "active_months": 2,
     "first_seen": "2026-11-16T23:54:16.046002+00:00"
   },
   "top_months": []
