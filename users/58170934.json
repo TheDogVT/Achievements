@@ -5,19 +5,22 @@
   "legacy": 1,
   "achievements": {
     "earned": {
-      "attend_3": "2026-12-17T22:50:41.725857+00:00"
+      "attend_3": "2026-12-17T22:50:41.725857+00:00",
+      "attend_5": "2026-12-22T02:23:57.849737+00:00"
     },
     "founded": {}
   },
   "decorations": {
     "unlocked": [
       "prefix_79",
-      "suffix_57"
+      "suffix_57",
+      "prefix_80",
+      "suffix_58"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 4,
+    "messages": 5,
     "active_months": 1,
     "first_seen": "2026-12"
   },
