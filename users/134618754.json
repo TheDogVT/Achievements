@@ -6,7 +6,8 @@
   "achievements": {
     "earned": {
       "gifted_times_1": "2026-11-01T22:35:43.546753+00:00",
-      "attend_3": "2026-11-22T22:51:03.341474+00:00"
+      "attend_3": "2026-11-22T22:51:03.341474+00:00",
+      "chat_pupcup": "2026-12-24T22:53:43.061996+00:00"
     },
     "founded": {}
   },
@@ -18,8 +19,8 @@
     "active": {}
   },
   "stats": {
-    "messages": 0,
-    "active_months": 1,
+    "messages": 2,
+    "active_months": 2,
     "first_seen": "2026-11"
   },
   "top_months": []
