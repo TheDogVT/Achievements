@@ -363,6 +363,11 @@
       "desc": "Awarded for rope toy warfare.",
       "type": "contains"
     },
+    "chat_pupcup": {
+      "name": "Pup Cup Connoisseur",
+      "desc": "Awarded for demanding frozen dairy treats.",
+      "type": "contains"
+    },
     "chat_wholet": {
       "name": "Baha Men Echo",
       "desc": "Awarded for the eternal question.",
