@@ -827,6 +827,12 @@
       "amount": 5,
       "type": "times"
     },
+    "gifted_times_10": {
+      "name": "Ad Hater.",
+      "desc": "Awarded gifting for the 10th time.",
+      "amount": 10,
+      "type": "times"
+    },
     "gifted_cumulative_5": {
       "name": "Mini Santa",
       "desc": "Awarded for 5 cumulative gifted subs.",

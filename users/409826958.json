@@ -4,17 +4,34 @@
   "pfp_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/5664d03b-08f5-440e-b5d9-cd4648926b8e-profile_image-300x300.png",
   "legacy": 2,
   "achievements": {
-    "earned": {},
+    "earned": {
+      "cheer_message_100": "2026-12-24T21:38:28.140839+00:00",
+      "cheer_message_1k": "2026-12-24T21:38:28.160350+00:00",
+      "cheer_cumulative_1k": "2026-12-24T21:38:28.176867+00:00",
+      "cheer_time_1": "2026-12-24T21:38:28.196381+00:00",
+      "cheer_1000": "2026-12-24T21:38:28.221136+00:00"
+    },
     "founded": {}
   },
   "decorations": {
-    "unlocked": [],
+    "unlocked": [
+      "name_4",
+      "prefix_8",
+      "prefix_48",
+      "suffix_35"
+    ],
     "active": {}
   },
   "stats": {
-    "messages": 4,
+    "messages": 6,
     "active_months": 2,
     "first_seen": "2026-11"
   },
-  "top_months": []
+  "top_months": [
+    {
+      "month": "2026-12",
+      "kind": "cheers",
+      "rank": 2
+    }
+  ]
 }
