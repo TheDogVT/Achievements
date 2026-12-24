@@ -6,7 +6,8 @@
   "achievements": {
     "earned": {
       "attend_3": "2026-11-03T21:20:42.705492+00:00",
-      "streak_3": "2026-11-03T21:20:42.736426+00:00"
+      "streak_3": "2026-11-03T21:20:42.736426+00:00",
+      "attend_5": "2026-12-24T23:01:10.381843+00:00"
     },
     "founded": {}
   },
@@ -15,13 +16,15 @@
       "prefix_79",
       "suffix_57",
       "prefix_89",
-      "suffix_67"
+      "suffix_67",
+      "prefix_80",
+      "suffix_58"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 6,
-    "active_months": 1,
+    "messages": 7,
+    "active_months": 2,
     "first_seen": "2026-11"
   },
   "top_months": []
