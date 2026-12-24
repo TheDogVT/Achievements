@@ -18,7 +18,8 @@
       "attend_10": "2026-11-28T21:45:07.319016+00:00",
       "redeem_checkin_10": "2026-12-13T21:05:24.679251+00:00",
       "chat_chain_member": "2026-12-17T21:04:52.830688+00:00",
-      "streak_5": "2026-12-18T21:08:56.799358+00:00"
+      "streak_5": "2026-12-18T21:08:56.799358+00:00",
+      "redeem_first_1": "2026-12-24T21:04:30.442405+00:00"
     },
     "founded": {}
   },
@@ -38,12 +39,16 @@
       "name_28",
       "suffix_108",
       "prefix_90",
-      "suffix_68"
+      "suffix_68",
+      "prefix_101",
+      "suffix_79"
     ],
-    "active": {}
+    "active": {
+      "system_badge": "system_first"
+    }
   },
   "stats": {
-    "messages": 14,
+    "messages": 16,
     "active_months": 2,
     "first_seen": "2026-06-23T22:21:19.868637+00:00"
   },
