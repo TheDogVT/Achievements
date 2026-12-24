@@ -73,7 +73,9 @@
       "donation_1": "2026-11-01T21:36:36.087376+00:00",
       "donation_5": "2026-11-01T21:36:36.106465+00:00",
       "donation_10": "2026-11-01T21:36:36.124543+00:00",
-      "donation_cumulative_10": "2026-11-01T21:36:36.160251+00:00"
+      "donation_cumulative_10": "2026-11-01T21:36:36.160251+00:00",
+      "donation_20": "2026-12-24T21:19:06.871256+00:00",
+      "donation_cumulative_25": "2026-12-24T21:19:06.901869+00:00"
     }
   },
   "decorations": {
@@ -122,7 +124,8 @@
       "suffix_60",
       "prefix_10",
       "prefix_94",
-      "suffix_72"
+      "suffix_72",
+      "name_10"
     ],
     "active": {
       "name_prefix": "prefix_140",
@@ -140,6 +143,11 @@
   "top_months": [
     {
       "month": "2026-11",
+      "kind": "donations",
+      "rank": 1
+    },
+    {
+      "month": "2026-12",
       "kind": "donations",
       "rank": 1
     }
