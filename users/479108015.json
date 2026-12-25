@@ -62,7 +62,9 @@
       "streak_30": "2026-12-14T21:06:58.108797+00:00",
       "redeem_checkin_30": "2026-12-19T21:21:53.374441+00:00",
       "chat_pupcup": "2026-12-24T22:27:11.662344+00:00",
-      "chat_dog_god": "2026-12-24T22:30:10.003399+00:00"
+      "chat_dog_god": "2026-12-24T22:30:10.003399+00:00",
+      "gifted_cumulative_5": "2026-12-25T23:01:06.305843+00:00",
+      "gifted_instance_5": "2026-12-25T23:01:06.332470+00:00"
     },
     "founded": {
       "chat_bath": "2026-11-01T21:21:40.056274+00:00",
@@ -114,14 +116,21 @@
       "suffix_60",
       "prefix_95",
       "suffix_73",
-      "suffix_5"
+      "suffix_5",
+      "name_14"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 791,
+    "messages": 795,
     "active_months": 2,
     "first_seen": "2026-11"
   },
-  "top_months": []
+  "top_months": [
+    {
+      "month": "2026-12",
+      "kind": "gifted",
+      "rank": 2
+    }
+  ]
 }
