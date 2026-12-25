@@ -64,7 +64,8 @@
       "chat_pupcup": "2026-12-24T22:27:11.662344+00:00",
       "chat_dog_god": "2026-12-24T22:30:10.003399+00:00",
       "gifted_cumulative_5": "2026-12-25T23:01:06.305843+00:00",
-      "gifted_instance_5": "2026-12-25T23:01:06.332470+00:00"
+      "gifted_instance_5": "2026-12-25T23:01:06.332470+00:00",
+      "cheer_100": "2026-12-25T23:05:15.352875+00:00"
     },
     "founded": {
       "chat_bath": "2026-11-01T21:21:40.056274+00:00",
@@ -117,12 +118,14 @@
       "prefix_95",
       "suffix_73",
       "suffix_5",
-      "name_14"
+      "name_14",
+      "prefix_76",
+      "suffix_19"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 796,
+    "messages": 801,
     "active_months": 2,
     "first_seen": "2026-11"
   },
