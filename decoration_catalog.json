@@ -735,6 +735,23 @@
       }
     }
   },
+  "prefix_38": {
+    "slot": "name_prefix",
+    "display_name": "XBOX",
+    "achievement_name": "NO SCOPE!",
+    "achievement_category": "cheer",
+    "achievement_id": "cheer_360",
+    "config": {
+      "outline": "basic",
+      "text": "XBOX",
+      "text_gradient_direction": "45deg",
+      "unlock": {
+        "category": "cheer",
+        "id": "cheer_360",
+        "type": "achievement"
+      }
+    }
+  },
   "prefix_39": {
     "slot": "name_prefix",
     "display_name": "Day",
@@ -2899,6 +2916,23 @@
       "unlock": {
         "category": "cheer",
         "id": "cheer_256",
+        "type": "achievement"
+      }
+    }
+  },
+  "suffix_24": {
+    "slot": "name_suffix",
+    "display_name": "Kiddie",
+    "achievement_name": "NO SCOPE!",
+    "achievement_category": "cheer",
+    "achievement_id": "cheer_360",
+    "config": {
+      "outline": "basic",
+      "text": "Kiddie",
+      "text_gradient_direction": "45deg",
+      "unlock": {
+        "category": "cheer",
+        "id": "cheer_360",
         "type": "achievement"
       }
     }

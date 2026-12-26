@@ -159,7 +159,8 @@
       "redeem_checkin_30": "2026-12-17T21:04:09.784502+00:00",
       "gamble_jackpot_total_3": "2026-12-19T21:31:27.485348+00:00",
       "redeem_pet_150": "2026-12-19T23:26:01.868754+00:00",
-      "gifted_times_10": "2026-12-24T21:38:41.564002+00:00"
+      "gifted_times_10": "2026-12-24T21:38:41.564002+00:00",
+      "cheer_360": "2026-12-26T21:16:59.092930+00:00"
     }
   },
   "decorations": {
@@ -270,7 +271,9 @@
       "suffix_73",
       "name_15",
       "prefix_45",
-      "suffix_33"
+      "suffix_33",
+      "prefix_38",
+      "suffix_24"
     ],
     "active": {
       "name_prefix": "prefix_78",
@@ -282,7 +285,7 @@
     }
   },
   "stats": {
-    "messages": 3764,
+    "messages": 3766,
     "active_months": 2,
     "first_seen": "2026-11"
   },
@@ -300,7 +303,7 @@
     {
       "month": "2026-12",
       "kind": "cheers",
-      "rank": 2
+      "rank": 1
     }
   ]
 }
