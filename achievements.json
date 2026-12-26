@@ -616,6 +616,12 @@
       "amount": 365,
       "type": "exact"
     },
+    "cheer_404": {
+      "name": "Achivement not found.",
+      "desc": "Awarded for cheering exactly 404 bits",
+      "amount": 404,
+      "type": "exact"
+    },
     "cheer_429": {
       "name": "Hahahah pot.",
       "desc": "Awarded for cheering exactly 420 bits",

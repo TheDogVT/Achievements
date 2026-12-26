@@ -784,6 +784,23 @@
       }
     }
   },
+  "prefix_40": {
+    "slot": "name_prefix",
+    "display_name": "404:",
+    "achievement_name": "Achivement not found.",
+    "achievement_category": "cheer",
+    "achievement_id": "cheer_404",
+    "config": {
+      "outline": "basic",
+      "text": "404:",
+      "text_gradient_direction": "45deg",
+      "unlock": {
+        "category": "cheer",
+        "id": "cheer_404",
+        "type": "achievement"
+      }
+    }
+  },
   "prefix_41": {
     "slot": "name_prefix",
     "display_name": "Byte",
@@ -2950,6 +2967,23 @@
       "unlock": {
         "category": "cheer",
         "id": "cheer_365",
+        "type": "achievement"
+      }
+    }
+  },
+  "suffix_26": {
+    "slot": "name_suffix",
+    "display_name": "not found",
+    "achievement_name": "Achivement not found.",
+    "achievement_category": "cheer",
+    "achievement_id": "cheer_404",
+    "config": {
+      "outline": "basic",
+      "text": "not found",
+      "text_gradient_direction": "45deg",
+      "unlock": {
+        "category": "cheer",
+        "id": "cheer_404",
         "type": "achievement"
       }
     }
