@@ -532,6 +532,12 @@
       "amount": 75000,
       "type": "cumulative"
     },
+    "cheer_cumulative_100k": {
+      "name": "Bit VIP.",
+      "desc": "Awarded for cheering 100,000 bits overall.",
+      "amount": 100000,
+      "type": "cumulative"
+    },
     "cheer_time_1": {
       "name": "Babys First Cheer.",
       "desc": "Awarded for cheering once.",
@@ -722,6 +728,12 @@
       "name": "(Platinum) True Pi.",
       "desc": "Awarded for cheering exactly 31415 bits",
       "amount": 31415,
+      "type": "exact"
+    },
+    "cheer_32768": {
+      "name": "(Platinum) ITS OVER. STOP.",
+      "desc": "Awarded for cheering exactly 32768 bits",
+      "amount": 32768,
       "type": "exact"
     }
   },

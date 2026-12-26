@@ -18,6 +18,26 @@
       }
     }
   },
+  "prestige_cheer_animated": {
+    "slot": "card_background",
+    "display_name": "Prestige Cheer Animated",
+    "achievement_name": "Bit VIP.",
+    "achievement_category": "cheer",
+    "achievement_id": "cheer_cumulative_100k",
+    "config": {
+      "background_class": "bg-chat-prestige-cheer bg-chat-prestige-cheer-animated",
+      "background_mode": "class",
+      "background_renderer": "cheer_crt",
+      "opacity": "100",
+      "text": "Prestige Cheer Animated",
+      "theme": "prestige-cheer",
+      "unlock": {
+        "category": "cheer",
+        "id": "cheer_cumulative_100k",
+        "type": "achievement"
+      }
+    }
+  },
   "prestige_cheer_static": {
     "slot": "card_background",
     "display_name": "Prestige Cheer",

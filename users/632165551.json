@@ -115,7 +115,9 @@
       "cheer_16384": "2026-11-03T22:17:43.082473+00:00",
       "gifted_cumulative_150": "2026-12-26T21:13:12.352172+00:00",
       "gifted_cumulative_175": "2026-12-26T21:13:12.364274+00:00",
-      "gifted_instance_50": "2026-12-26T21:13:12.489652+00:00"
+      "gifted_instance_50": "2026-12-26T21:13:12.489652+00:00",
+      "cheer_cumulative_100k": "2026-12-26T21:37:58.095822+00:00",
+      "cheer_32768": "2026-12-26T21:37:58.111596+00:00"
     }
   },
   "decorations": {
@@ -209,12 +211,13 @@
       "prefix_120",
       "background_1",
       "name_26",
-      "message_3"
+      "message_3",
+      "prestige_cheer_animated"
     ],
     "active": {}
   },
   "stats": {
-    "messages": 420,
+    "messages": 428,
     "active_months": 2,
     "first_seen": "2026-11"
   },
@@ -227,6 +230,11 @@
     {
       "month": "2026-11",
       "kind": "gifted",
+      "rank": 1
+    },
+    {
+      "month": "2026-12",
+      "kind": "cheers",
       "rank": 1
     },
     {
