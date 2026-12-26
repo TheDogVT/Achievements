@@ -4,17 +4,46 @@
   "pfp_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-300x300.png",
   "legacy": 1,
   "achievements": {
-    "earned": {},
+    "earned": {
+      "gifted_cumulative_5": "2026-12-26T21:13:12.537168+00:00",
+      "gifted_cumulative_10": "2026-12-26T21:13:12.602331+00:00",
+      "gifted_cumulative_15": "2026-12-26T21:13:12.651978+00:00",
+      "gifted_cumulative_20": "2026-12-26T21:13:12.717677+00:00",
+      "gifted_cumulative_25": "2026-12-26T21:13:12.764804+00:00",
+      "gifted_cumulative_30": "2026-12-26T21:13:12.782373+00:00",
+      "gifted_cumulative_40": "2026-12-26T21:13:12.801408+00:00",
+      "gifted_cumulative_50": "2026-12-26T21:13:12.818000+00:00",
+      "gifted_times_1": "2026-12-26T21:13:12.832520+00:00",
+      "gifted_instance_5": "2026-12-26T21:13:12.847115+00:00",
+      "gifted_instance_10": "2026-12-26T21:13:12.881247+00:00",
+      "gifted_instance_20": "2026-12-26T21:13:12.899772+00:00",
+      "gifted_instance_50": "2026-12-26T21:13:12.942658+00:00"
+    },
     "founded": {}
   },
   "decorations": {
-    "unlocked": [],
+    "unlocked": [
+      "name_14",
+      "name_15",
+      "name_16",
+      "name_17",
+      "name_18",
+      "name_19",
+      "name_20",
+      "name_21"
+    ],
     "active": {}
   },
   "stats": {
     "messages": 0,
-    "active_months": 0,
-    "first_seen": null
+    "active_months": 1,
+    "first_seen": "2026-12"
   },
-  "top_months": []
+  "top_months": [
+    {
+      "month": "2026-12",
+      "kind": "gifted",
+      "rank": 2
+    }
+  ]
 }

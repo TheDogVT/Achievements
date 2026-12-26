@@ -1,4 +1,23 @@
 {
+  "background_1": {
+    "slot": "card_background",
+    "display_name": "Prestige Gifted Subs",
+    "achievement_name": "Huge Doggo Promoter",
+    "achievement_category": "gifted",
+    "achievement_id": "gifted_cumulative_175",
+    "config": {
+      "background_class": "bg-chat-prestige-gifted",
+      "background_mode": "class",
+      "opacity": "100",
+      "text": "Prestige Gifted Subs",
+      "theme": "prestige-gifted",
+      "unlock": {
+        "category": "gifted",
+        "id": "gifted_cumulative_175",
+        "type": "achievement"
+      }
+    }
+  },
   "prestige_cheer_static": {
     "slot": "card_background",
     "display_name": "Prestige Cheer",
@@ -136,6 +155,45 @@
       "unlock": {
         "category": "chat",
         "id": "chat_bath",
+        "type": "achievement"
+      }
+    }
+  },
+  "prefix_120": {
+    "slot": "name_prefix",
+    "display_name": "Prestige Gifted Subs Name",
+    "achievement_name": "Huge Doggo Promoter",
+    "achievement_category": "gifted",
+    "achievement_id": "gifted_cumulative_175",
+    "config": {
+      "font_family": "Quicksand",
+      "font_size": "16px",
+      "font_style": "normal",
+      "font_weight": "700",
+      "glow_color": "rgba(255, 255, 255, 0.75)",
+      "glow_layers": [
+        {
+          "animation": "breathe",
+          "color": "rgba(255, 250, 252, 0.7)",
+          "distance": "2",
+          "fade": "45",
+          "plane": "back",
+          "spread": "45"
+        }
+      ],
+      "label": "Prestige Gifted Subs Name",
+      "outline": "basic",
+      "outline_color": "#f1c9cc",
+      "outline_light_color": "#f4c9cc",
+      "outline_light_thickness": "1",
+      "outline_position": "outer_fake",
+      "outline_thickness": "3.5",
+      "text": "Comutt Protector",
+      "text_color": "#4a1226",
+      "theme": "prestige-gifted",
+      "unlock": {
+        "category": "gifted",
+        "id": "gifted_cumulative_175",
         "type": "achievement"
       }
     }
@@ -2191,6 +2249,44 @@
       }
     }
   },
+  "name_26": {
+    "slot": "name_base",
+    "display_name": "Prestige Gifted Subs Name",
+    "achievement_name": "Huge Doggo Promoter",
+    "achievement_category": "gifted",
+    "achievement_id": "gifted_cumulative_175",
+    "config": {
+      "font_family": "Quicksand",
+      "font_size": "22px",
+      "font_style": "normal",
+      "font_weight": "700",
+      "glow_color": "rgba(255, 255, 255, 0.75)",
+      "glow_layers": [
+        {
+          "animation": "breathe",
+          "color": "rgba(255, 250, 252, 0.7)",
+          "distance": "2",
+          "fade": "45",
+          "plane": "back",
+          "spread": "45"
+        }
+      ],
+      "label": "Prestige Gifted Subs Name",
+      "outline": "basic",
+      "outline_color": "#f1c9cc",
+      "outline_light_color": "#f4c9cc",
+      "outline_light_thickness": "1",
+      "outline_position": "outer_fake",
+      "outline_thickness": "3.5",
+      "text_color": "#4a1226",
+      "theme": "prestige-gifted",
+      "unlock": {
+        "category": "gifted",
+        "id": "gifted_cumulative_175",
+        "type": "achievement"
+      }
+    }
+  },
   "name_4": {
     "slot": "name_base",
     "display_name": "name_4",
@@ -2603,6 +2699,45 @@
       "unlock": {
         "category": "cheer",
         "id": "cheer_cumulative_50k",
+        "type": "achievement"
+      }
+    }
+  },
+  "message_3": {
+    "slot": "message_text",
+    "display_name": "Prestige Gifted Subs Name",
+    "achievement_name": "Huge Doggo Promoter",
+    "achievement_category": "gifted",
+    "achievement_id": "gifted_cumulative_175",
+    "config": {
+      "font_family": "Quicksand",
+      "font_size": "31px",
+      "font_style": "normal",
+      "font_weight": "700",
+      "glow_color": "rgba(255, 255, 255, 0.75)",
+      "glow_layers": [
+        {
+          "animation": "breathe",
+          "color": "rgba(255, 250, 252, 0.7)",
+          "distance": "2",
+          "fade": "45",
+          "plane": "back",
+          "spread": "45"
+        }
+      ],
+      "label": "Prestige Gifted Subs Name",
+      "outline": "basic",
+      "outline_color": "#f1c9cc",
+      "outline_light_color": "#f4c9cc",
+      "outline_light_thickness": "1",
+      "outline_position": "outer_fake",
+      "outline_thickness": "3.5",
+      "text": "Test",
+      "text_color": "#4a1226",
+      "theme": "prestige-gifted",
+      "unlock": {
+        "category": "gifted",
+        "id": "gifted_cumulative_175",
         "type": "achievement"
       }
     }

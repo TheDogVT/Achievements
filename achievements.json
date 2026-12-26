@@ -898,6 +898,18 @@
       "amount": 100,
       "type": "cumulative"
     },
+    "gifted_cumulative_150": {
+      "name": "Big Doggo Promoter",
+      "desc": "Awarded for 150 cumulative gifted subs.",
+      "amount": 150,
+      "type": "cumulative"
+    },
+    "gifted_cumulative_175": {
+      "name": "Huge Doggo Promoter",
+      "desc": "Awarded for 175 cumulative gifted subs.",
+      "amount": 175,
+      "type": "cumulative"
+    },
     "gifted_instance_5": {
       "name": "Gifty Bomba",
       "desc": "Awarded for gifting 5 subs or more at once.",
@@ -914,6 +926,12 @@
       "name": "Gifted Bomb Run",
       "desc": "Awarded for gifting 20 subs or more at once.",
       "amount": 20,
+      "type": "instance"
+    },
+    "gifted_instance_50": {
+      "name": "Gifted Nuke",
+      "desc": "Awarded for gifting 50 subs or more at once.",
+      "amount": 50,
       "type": "instance"
     }
   },
