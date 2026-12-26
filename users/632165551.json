@@ -86,7 +86,8 @@
       "gamble_total_loss_1": "2026-12-21T02:06:19.802287+00:00",
       "attend_25": "2026-12-26T21:13:12.323169+00:00",
       "gifted_times_10": "2026-12-26T21:13:12.432993+00:00",
-      "redeem_pet_5": "2026-12-26T21:40:18.292620+00:00"
+      "redeem_pet_5": "2026-12-26T21:40:18.292620+00:00",
+      "chat_500": "2026-12-26T22:09:55.735057+00:00"
     },
     "founded": {
       "chat_derp": "2026-11-01T21:30:39.518606+00:00",
@@ -213,7 +214,8 @@
       "background_1",
       "name_26",
       "message_3",
-      "prestige_cheer_animated"
+      "prestige_cheer_animated",
+      "prefix_3"
     ],
     "active": {
       "name_prefix": "prefix_119",
@@ -223,7 +225,7 @@
     }
   },
   "stats": {
-    "messages": 494,
+    "messages": 503,
     "active_months": 2,
     "first_seen": "2026-11"
   },
