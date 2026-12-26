@@ -4,11 +4,16 @@
   "pfp_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/4ec26e9c-ffcc-4efe-be5a-1614820fe815-profile_image-300x300.png",
   "legacy": 1,
   "achievements": {
-    "earned": {},
+    "earned": {
+      "attend_3": "2026-12-26T23:16:24.663824+00:00"
+    },
     "founded": {}
   },
   "decorations": {
-    "unlocked": [],
+    "unlocked": [
+      "prefix_79",
+      "suffix_57"
+    ],
     "active": {}
   },
   "stats": {
