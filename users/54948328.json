@@ -290,7 +290,7 @@
     }
   },
   "stats": {
-    "messages": 3796,
+    "messages": 3809,
     "active_months": 2,
     "first_seen": "2026-11"
   },
@@ -309,6 +309,11 @@
       "month": "2026-12",
       "kind": "cheers",
       "rank": 2
+    },
+    {
+      "month": "2026-12",
+      "kind": "gifted",
+      "rank": 3
     }
   ]
 }

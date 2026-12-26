@@ -215,10 +215,15 @@
       "message_3",
       "prestige_cheer_animated"
     ],
-    "active": {}
+    "active": {
+      "name_prefix": "prefix_119",
+      "name_base": "name_8",
+      "message_text": "message_2",
+      "card_background": "prestige_cheer_animated"
+    }
   },
   "stats": {
-    "messages": 440,
+    "messages": 494,
     "active_months": 2,
     "first_seen": "2026-11"
   },
