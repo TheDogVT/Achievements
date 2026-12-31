@@ -11,7 +11,8 @@
       "cheer_123": "2026-11-01T21:35:05.718464+00:00",
       "chat_10": "2026-11-01T21:56:10.854024+00:00",
       "chat_bork": "2026-11-01T21:56:10.872757+00:00",
-      "chat_floofy": "2026-11-01T22:02:53.638688+00:00"
+      "chat_floofy": "2026-11-01T22:02:53.638688+00:00",
+      "attend_3": "2026-12-31T21:43:39.177850+00:00"
     },
     "founded": {
       "BALSDJHAUISKHDHUIOAS": "2026-11-01T21:33:27.205440+00:00"
@@ -27,7 +28,9 @@
       "prefix_7",
       "prefix_126",
       "suffix_100",
-      "prefix_139"
+      "prefix_139",
+      "prefix_79",
+      "suffix_57"
     ],
     "active": {
       "name_prefix": "prefix_122",
@@ -36,8 +39,8 @@
     }
   },
   "stats": {
-    "messages": 22,
-    "active_months": 1,
+    "messages": 23,
+    "active_months": 2,
     "first_seen": "2026-11"
   },
   "top_months": []
