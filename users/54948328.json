@@ -162,7 +162,8 @@
       "redeem_pet_150": "2026-12-19T23:26:01.868754+00:00",
       "gifted_times_10": "2026-12-24T21:38:41.564002+00:00",
       "cheer_360": "2026-12-26T21:16:59.092930+00:00",
-      "cheer_404": "2026-12-26T21:29:11.020552+00:00"
+      "cheer_404": "2026-12-26T21:29:11.020552+00:00",
+      "redeem_total_400": "2026-12-31T21:03:11.860135+00:00"
     }
   },
   "decorations": {
@@ -285,11 +286,12 @@
       "name_base": "name_5",
       "name_suffix": "suffix_107",
       "washi_color": "washi_lavender",
-      "washi_position": "washi_top_center"
+      "washi_position": "washi_top_center",
+      "system_badge": "system_first"
     }
   },
   "stats": {
-    "messages": 3970,
+    "messages": 3972,
     "active_months": 2,
     "first_seen": "2026-11"
   },
