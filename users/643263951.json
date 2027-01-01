@@ -114,7 +114,8 @@
       "streak_21": "2026-12-26T21:03:14.101075+00:00",
       "cheer_360": "2026-12-26T21:17:50.006980+00:00",
       "cheer_144": "2026-12-26T21:19:06.781120+00:00",
-      "redeem_total_150": "2026-12-31T21:19:51.386271+00:00"
+      "redeem_total_150": "2026-12-31T21:19:51.386271+00:00",
+      "gifted_cumulative_10": "2027-01-01T23:03:22.832759+00:00"
     },
     "founded": {
       "chat_dog_god": "2026-11-01T21:21:16.519499+00:00",
@@ -206,7 +207,8 @@
       "suffix_72",
       "prefix_38",
       "suffix_24",
-      "prefix_35"
+      "prefix_35",
+      "name_15"
     ],
     "active": {
       "name_prefix": "prefix_16",
@@ -217,11 +219,16 @@
     }
   },
   "stats": {
-    "messages": 1849,
+    "messages": 1853,
     "active_months": 3,
     "first_seen": "2026-11"
   },
   "top_months": [
+    {
+      "month": "2027-1",
+      "kind": "gifted",
+      "rank": 2
+    },
     {
       "month": "2027-1",
       "kind": "chat",
