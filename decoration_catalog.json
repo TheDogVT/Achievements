@@ -105,6 +105,22 @@
       }
     }
   },
+  "prefix_103": {
+    "slot": "name_prefix",
+    "display_name": "Front Runner",
+    "achievement_name": "Queue Skipper",
+    "achievement_category": "redeems",
+    "achievement_id": "redeem_first_25",
+    "config": {
+      "outline": "basic",
+      "text": "Front Runner",
+      "unlock": {
+        "category": "redeems",
+        "id": "redeem_first_25",
+        "type": "achievement"
+      }
+    }
+  },
   "prefix_119": {
     "slot": "name_prefix",
     "display_name": "Prestige Cheer Name",
@@ -3881,6 +3897,23 @@
       "unlock": {
         "category": "redeems",
         "id": "redeem_first_10",
+        "type": "achievement"
+      }
+    }
+  },
+  "suffix_81": {
+    "slot": "name_suffix",
+    "display_name": "[25 FIRSTS]",
+    "achievement_name": "Queue Skipper",
+    "achievement_category": "redeems",
+    "achievement_id": "redeem_first_25",
+    "config": {
+      "font_family": "VT323",
+      "outline": "basic",
+      "text": "[25 FIRSTS]",
+      "unlock": {
+        "category": "redeems",
+        "id": "redeem_first_25",
         "type": "achievement"
       }
     }

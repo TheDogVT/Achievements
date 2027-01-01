@@ -12,9 +12,15 @@
     "active": {}
   },
   "stats": {
-    "messages": 982,
-    "active_months": 2,
+    "messages": 986,
+    "active_months": 3,
     "first_seen": "2026-11"
   },
-  "top_months": []
+  "top_months": [
+    {
+      "month": "2027-1",
+      "kind": "chat",
+      "rank": 2
+    }
+  ]
 }

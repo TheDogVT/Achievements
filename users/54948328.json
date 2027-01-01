@@ -163,7 +163,8 @@
       "gifted_times_10": "2026-12-24T21:38:41.564002+00:00",
       "cheer_360": "2026-12-26T21:16:59.092930+00:00",
       "cheer_404": "2026-12-26T21:29:11.020552+00:00",
-      "redeem_total_400": "2026-12-31T21:03:11.860135+00:00"
+      "redeem_total_400": "2026-12-31T21:03:11.860135+00:00",
+      "redeem_first_25": "2027-01-01T21:04:26.829154+00:00"
     }
   },
   "decorations": {
@@ -279,7 +280,9 @@
       "suffix_24",
       "prefix_40",
       "suffix_26",
-      "name_16"
+      "name_16",
+      "prefix_103",
+      "suffix_81"
     ],
     "active": {
       "name_prefix": "prefix_78",
@@ -291,8 +294,8 @@
     }
   },
   "stats": {
-    "messages": 3990,
-    "active_months": 2,
+    "messages": 3994,
+    "active_months": 3,
     "first_seen": "2026-11"
   },
   "top_months": [
@@ -315,6 +318,11 @@
       "month": "2026-12",
       "kind": "gifted",
       "rank": 3
+    },
+    {
+      "month": "2027-1",
+      "kind": "chat",
+      "rank": 1
     }
   ]
 }

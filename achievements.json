@@ -1075,6 +1075,11 @@
       "desc": "Awarded for getting first for the 10th time.",
       "amount": 10
     },
+    "redeem_first_25": {
+      "name": "Queue Skipper",
+      "desc": "Awarded for getting first for the 25th time.",
+      "amount": 25
+    },
     "redeem_total_5": {
       "name": "Curious Redeemer.",
       "desc": "Awarded for using 5 channel point redeems.",

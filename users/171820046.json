@@ -13,7 +13,9 @@
       "redeem_checkin_1": "2026-11-12T21:54:57.752003+00:00",
       "redeem_checkin_2": "2026-11-15T22:50:53.069600+00:00",
       "chat_ball": "2026-11-15T22:53:15.187079+00:00",
-      "attend_10": "2026-12-05T00:35:00.586611+00:00"
+      "attend_10": "2026-12-05T00:35:00.586611+00:00",
+      "redeem_total_5": "2027-01-01T21:04:40.069421+00:00",
+      "chat_blep": "2027-01-01T21:04:45.925923+00:00"
     },
     "founded": {}
   },
@@ -30,7 +32,9 @@
       "suffix_58",
       "prefix_77",
       "prefix_81",
-      "suffix_59"
+      "suffix_59",
+      "prefix_14",
+      "suffix_56"
     ],
     "active": {
       "name_prefix": "prefix_7",
@@ -40,9 +44,15 @@
     }
   },
   "stats": {
-    "messages": 95,
-    "active_months": 2,
+    "messages": 98,
+    "active_months": 3,
     "first_seen": "2026-11"
   },
-  "top_months": []
+  "top_months": [
+    {
+      "month": "2027-1",
+      "kind": "chat",
+      "rank": 3
+    }
+  ]
 }
