@@ -158,7 +158,7 @@
     }
   },
   "stats": {
-    "messages": 1657,
+    "messages": 1666,
     "active_months": 3,
     "first_seen": "2026-11"
   },
@@ -166,6 +166,11 @@
     {
       "month": "2026-12",
       "kind": "cheers",
+      "rank": 3
+    },
+    {
+      "month": "2027-1",
+      "kind": "chat",
       "rank": 3
     }
   ]
