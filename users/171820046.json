@@ -44,15 +44,9 @@
     }
   },
   "stats": {
-    "messages": 98,
+    "messages": 99,
     "active_months": 3,
     "first_seen": "2026-11"
   },
-  "top_months": [
-    {
-      "month": "2027-1",
-      "kind": "chat",
-      "rank": 3
-    }
-  ]
+  "top_months": []
 }
