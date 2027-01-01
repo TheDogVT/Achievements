@@ -183,8 +183,8 @@
     }
   },
   "stats": {
-    "messages": 6062,
-    "active_months": 2,
+    "messages": 6074,
+    "active_months": 3,
     "first_seen": "2026-08-09T22:21:03.669062+00:00"
   },
   "top_months": [
@@ -195,6 +195,11 @@
     },
     {
       "month": "2026-12",
+      "kind": "chat",
+      "rank": 3
+    },
+    {
+      "month": "2027-1",
       "kind": "chat",
       "rank": 3
     }
